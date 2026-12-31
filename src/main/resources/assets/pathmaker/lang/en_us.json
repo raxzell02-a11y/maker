@@ -1,0 +1,8 @@
+{
+  "key.categories.pathmaker": "Pathmaker Survival",
+  "key.pathmaker.add_node": "Add Path Node / Point",
+  "key.pathmaker.undo_node": "Undo Last Node",
+  "key.pathmaker.clear": "Clear Path",
+  "key.pathmaker.toggle_hologram": "Toggle Hologram Overlay",
+  "key.pathmaker.cycle_width": "Cycle Road Width (3/5/7)"
+}
